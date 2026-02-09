@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "projectId": "PROJ-2026-0209-jsonlint",
+  "projectDir": "/Users/caine/Projects/jsonlint",
+  "contractPath": null,
+  "agents": [
+    "python-cli-dev",
+    "qa-engineer",
+    "scribe",
+    "git-commit-agent",
+    "project-lead"
+  ],
+  "tasks": {
+    "TASK_001": {
+      "agent": "python-cli-dev",
+      "file": "TASK_001_python-cli-dev.md",
+      "depends": [],
+      "type": "dev",
+      "state": "COMPLETE",
+      "completedAt": "2026-02-09T18:22:14"
+    },
+    "TASK_002": {
+      "agent": "qa-engineer",
+      "file": "TASK_002_qa-engineer.md",
+      "depends": [
+        "TASK_001"
+      ],
+      "type": "qa",
+      "state": "PENDING"
+    },
+    "TASK_003": {
+      "agent": "scribe",
+      "file": "TASK_003_scribe.md",
+      "depends": [
+        "TASK_001"
+      ],
+      "type": "scribe",
+      "state": "COMPLETE",
+      "completedAt": "2026-02-09T18:26:40"
+    },
+    "TASK_004": {
+      "agent": "git-commit-agent",
+      "file": "TASK_004_git-commit-agent.md",
+      "depends": [
+        "TASK_002"
+      ],
+      "type": "commit",
+      "state": "COMPLETE",
+      "completedAt": "2026-02-09T18:27:40"
+    }
+  },
+  "metadata": {
+    "created": "2026-02-09",
+    "lastUpdated": "2026-02-09",
+    "complexity": "2/5",
+    "domain": "Engineering",
+    "lastModified": "2026-02-09T18:27:40"
+  }
+}
